@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        textarea {
+            width: 100%;
+            height: 150px;
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            resize: none;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .notes-list {
+            margin-top: 20px;
+        }
+
+        .note-item {
+            background: #f9f9f9;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .note-item button {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: red;
+            color: white;
+            font-size: 12px;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NoteBook</h1>
+    </header>
+    <div class="container">
+        <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+        <button id="saveNote">Save Note</button>
+        <div class="notes-list" id="notesList"></div>
+    </div>
+
+    <script>
+        const noteInput = document.getElementById("noteInput");
+        const saveNoteButton = document.getElementById("saveNote");
+        const notesList = document.getElementById("notesList");
+
+        // Load saved notes from localStorage on page load
+        document.addEventListener("DOMContentLoaded", loadNotes);
+
+        // Save a note
+        saveNoteButton.addEventListener("click", () => {
+            const noteText = noteInput.value.trim();
+            if (noteText) {
+                saveNoteToLocal(noteText);
+                noteInput.value = "";
+                loadNotes();
+            }
+        });
+
+        // Save note to localStorage
+        function saveNoteToLocal(note) {
+            const notes = JSON.parse(localStorage.getItem("notes")) || [];
+            notes.push(note);
+            localStorage.setItem("notes", JSON.stringify(notes));
+        }
+
+        // Load notes from localStorage
+        function loadNotes() {
+            notesList.innerHTML = ""; // Clear the current list
+            const notes = JSON.parse(localStorage.getItem("notes")) || [];
+            notes.forEach((note, index) => {
+                const noteItem = document.createElement("div");
+                noteItem.classList.add("note-item");
+                noteItem.textContent = note;
+
+                // Add delete button to each note
+                const deleteButton = document.createElement("button");
+                deleteButton.textContent = "Delete";
+                deleteButton.onclick = () => {
+                    deleteNoteFromLocal(index);
+                    loadNotes();
+                };
+
+                noteItem.appendChild(deleteButton);
+                notesList.appendChild(noteItem);
+            });
+        }
+
+        // Delete a note from localStorage
+        function deleteNoteFromLocal(index) {
+            const notes = JSON.parse(localStorage.getItem("notes")) || [];
+            notes.splice(index, 1);
+            localStorage.setItem("notes", JSON.stringify(notes));
+        }
+    </script>
+</body>
+</html>

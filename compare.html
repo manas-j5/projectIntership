@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="styles1.css">
+    <title>DSA Roadmap</title>
+   
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DSA Roadmap</h1>
+            <p>Your guide to mastering Data Structures and Algorithms</p>
+        </div>
+    </header>
+
+    
+
+            <div class="all-list">
+            <ul>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/introduction-to-dsa/">1. Introduction to DSA</a></h3>
+                    <pre>Understand the importance of DSA and the fundamental concepts like time and space complexity.
+                        Data structures and algorithms (DSA) are two important aspects of any programming language. Every programming language has its own data structures and different types of algorithms to handle these data structures.
+
+Data Structures are used to organise and store data to use it in an effective way when performing data operations.
+
+Algorithm is a step-by-step procedure, which defines a set of instructions to be executed in a certain order to get the desired output. Algorithms are generally created independent of underlying languages, i.e. an algorithm can be implemented in more than one programming language.
+
+Almost every enterprise application uses various types of data structures in one or the other way. So, as a programmer, data structures and algorithms are really important aspects of day-to-day programming.
+
+A data structure is a particular way to arrange data so it can be saved in memory and retrieved for later use where as an algorithm is a set of steps for solving a known problem. Data Structures and Algorithms is abbreviated as DSA in the context of Computer Science.
+This tutorial will give you a great understanding on Data Structures needed to understand the complexity of enterprise level applications and need of algorithms, and data structures.
+
+
+<pre class ="text">Why to Learn Data Structures & Algorithms (DSA)?</pre>
+As applications are getting complex and data rich, there are three common problems that applications face now-a-days.
+
+Data Search − Consider an inventory of 1 million(106) items of a store. If the application is to search an item, it has to search an item in 1 million(106) items every time slowing down the search. As data grows, search will become slower.
+
+Processor speed − Processor speed although being very high, falls limited if the data grows to billion records.
+
+Multiple requests − As thousands of users can search data simultaneously on a web server, even the fast server fails while searching the data.
+
+To solve the above-mentioned problems, data structures come to rescue. Data can be organized in a data structure in such a way that all items may not be required to be searched, and the required data can be searched almost instantly.
+
+Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+
+How to start learning Data Structures & Algorithms (DSA)?
+The basic steps to learn DSA is as follows:
+
+Step 1 - Learn Time and Space complexities
+Time and Space complexities are the measures of the amount of time required to execute the code (Time Complexity) and amount of space required to execute the code (Space Complexity).
+
+Step 2 - Learn Different Data Structures
+Here we learn different types of data structures like Array, Stack, Queye, Linked List et.
+
+Step 3 - Learn Different Algorithms
+Once you have good undertanding about various data sturtcures then you can start learning associated algorithms to process the data stored in these data structures. These algorithms include searching, sorting, and other different algorithms.
+
+<pre class ="text">Applications of Data Structures & Algorithms (DSA)</pre>
+From the data structure point of view, following are some important categories of algorithms −
+
+Search − Algorithm to search an item in a data structure.
+
+Sort − Algorithm to sort items in a certain order.
+
+Insert − Algorithm to insert item in a data structure.
+
+Update − Algorithm to update an existing item in a data structure.
+
+Delete − Algorithm to delete an existing item from a data structure.
+
+The following computer problems can be solved using Data Structures −
+
+Fibonacci number series
+Knapsack problem
+Tower of Hanoi
+All pair shortest path by Floyd-Warshall
+Shortest path by Dijkstra
+Project scheduling
+Who Should Learn DSA
+This tutorial has been designed for Computer Science Students as well as Software Professionals who are willing to learn data Structures and Algorithm (DSA) Programming in simple and easy steps.
+
+After completing this tutorial you will be at intermediate level of expertise from where you can take yourself to higher level of expertise.
+
+
+                    </pre>
+                </li>
+                <li class="roadmap-item">
+                    <a href="https://www.w3schools.com/dsa/dsa_data_arrays.php"><h3>2. Arrays</h3></a>
+                    <pre>Learn basic operations on arrays, types of arrays, and their applications. Arrays form the foundation of many algorithms.
+                        An array is a type of linear data structure that is defined as a collection of elements with same or different data types. They exist in both single dimension and multiple dimensions. These data structures come into picture when there is a necessity to store multiple elements of similar nature together at one place.
+
+Array
+The difference between an array index and a memory address is that the array index acts like a key value to label the elements in the array. However, a memory address is the starting address of free memory available.
+
+Following are the important terms to understand the concept of Array.
+
+Element − Each item stored in an array is called an element.
+
+Index − Each location of an element in an array has a numerical index, which is used to identify the element.
+
+Syntax
+Creating an array in C and C++ programming languages −
+
+data_type array_name[array_size]={elements separated by commas}
+or,
+data_type array_name[array_size];
+Creating an array in Java programming language −
+
+data_type[] array_name = {elements separated by commas}
+or,
+data_type array_name = new data_type[array_size];
+Ezoic
+Need for Arrays
+Arrays are used as solutions to many problems from the small sorting problems to more complex problems like travelling salesperson problem. There are many data structures other than arrays that provide efficient time and space complexity for these problems, so what makes using arrays better? The answer lies in the random access lookup time.
+
+Arrays provide O(1) random access lookup time. That means, accessing the 1st index of the array and the 1000th index of the array will both take the same time. This is due to the fact that array comes with a pointer and an offset value. The pointer points to the right location of the memory and the offset value shows how far to look in the said memory.
+
+                           array_name[index]
+                              |       |
+                           Pointer   Offset
+Therefore, in an array with 6 elements, to access the 1st element, array is pointed towards the 0th index. Similarly, to access the 6th element, array is pointed towards the 5th index.
+
+Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+
+Array Representation
+Arrays are represented as a collection of buckets where each bucket stores one element. These buckets are indexed from '0' to 'n-1', where n is the size of that particular array. For example, an array with size 10 will have buckets indexed from 0 to 9.
+
+This indexing will be similar for the multidimensional arrays as well. If it is a 2-dimensional array, it will have sub-buckets in each bucket. Then it will be indexed as array_name[m][n], where m and n are the sizes of each level in the array.
+
+Array Representation
+As per the above illustration, following are the important points to be considered.
+
+Index starts with 0.
+
+Array length is 9 which means it can store 9 elements.
+
+Each element can be accessed via its index. For example, we can fetch an element at index 6 as 23.
+
+Ezoic
+Basic Operations in Arrays
+The basic operations in the Arrays are insertion, deletion, searching, display, traverse, and update. These operations are usually performed to either modify the data in the array or to report the status of the array.
+
+Following are the basic operations supported by an array.
+
+Traverse − print all the array elements one by one.
+
+Insertion − Adds an element at the given index.
+
+Deletion − Deletes an element at the given index.
+
+Search − Searches an element using the given index or by the value.
+
+Update − Updates an element at the given index.
+
+Display − Displays the contents of the array.
+                    </pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/linked-list-data-structure/">3. Linked Lists</a></h3>
+                    <pre>A linked list is a linear data structure which can store a collection of "nodes" connected together via links i.e. pointers. Linked lists nodes are not stored at a contiguous location, rather they are linked using pointers to the different memory locations. A node consists of the data value and a pointer to the address of the next node within the linked list.
+
+                        A linked list is a dynamic linear data structure whose memory size can be allocated or de-allocated at run time based on the operation insertion or deletion, this helps in using system memory efficiently. Linked lists can be used to implment various data structures like a stack, queue, graph, hash maps, etc.
+                        
+                        Linked Lists
+                        A linked list starts with a head node which points to the first node. Every node consists of data which holds the actual data (value) associated with the node and a next pointer which holds the memory address of the next node in the linked list. The last node is called the tail node in the list which points to null indicating the end of the list.
+                        
+                        Ezoic
+                        Linked Lists vs Arrays
+                        In case of arrays, the size is given at the time of creation and so arrays are of fixed lenghth where as Linked lists are dynamic in size and any number of nodes can be added in the linked lists dynamically. An array can accommodate similar types of data types where as linked lists can store various nodes of different data types.
+                        
+                        Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                        
+                        Types of Linked List
+                        Following are the various types of linked list.
+                        
+                        Singly Linked Lists
+                        Singly linked lists contain two "buckets" in one node; one bucket holds the data and the other bucket holds the address of the next node of the list. Traversals can be done in one direction only as there is only a single link between two nodes of the same list.
+                        
+                        Singly Linked Lists
+                        Doubly Linked Lists
+                        Doubly Linked Lists contain three "buckets" in one node; one bucket holds the data and the other buckets hold the addresses of the previous and next nodes in the list. The list is traversed twice as the nodes in the list are connected to each other from both sides.
+                        
+                        Doubly Linked Lists
+                        Circular Linked Lists
+                        Circular linked lists can exist in both singly linked list and doubly linked list.
+                        
+                        Since the last node and the first node of the circular linked list are connected, the traversal in this linked list will go on forever until it is broken.
+                        
+                        Circular_Linked_Lists
+                        Ezoic
+                        Basic Operations in Linked List
+                        The basic operations in the linked lists are insertion, deletion, searching, display, and deleting an element at a given key. These operations are performed on Singly Linked Lists as given below −
+                        
+                        Insertion − Adds an element at the beginning of the list.
+                        
+                        Deletion − Deletes an element at the beginning of the list.
+                        
+                        Display − Displays the complete list.
+                        
+                        Search − Searches an element using the given key.
+                        
+                        Delete − Deletes an element using the given key.</pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/stack-data-structure/">4. Stacks and Queues</a></h3>
+            <pre>What is a Stack?
+                A stack is a linear data structure where elements are stored in the LIFO (Last In First Out) principle where the last element inserted would be the first element to be deleted. A stack is an Abstract Data Type (ADT), that is popularly used in most programming languages. It is named stack because it has the similar operations as the real-world stacks, for example − a pack of cards or a pile of plates, etc.
+                
+                stack example
+                Stack is considered a complex data structure because it uses other data structures for implementation, such as Arrays, Linked lists, etc.
+                
+                Ezoic
+                Stack Representation
+                A stack allows all data operations at one end only. At any given time, we can only access the top element of a stack.
+                
+                The following diagram depicts a stack and its operations −
+                
+                Stack Representation
+                A stack can be implemented by means of Array, Structure, Pointer, and Linked List. Stack can either be a fixed size one or it may have a sense of dynamic resizing. Here, we are going to implement stack using arrays, which makes it a fixed size stack implementation.
+                
+                Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                
+                Basic Operations on Stacks
+                Stack operations are usually performed for initialization, usage and, de-initialization of the stack ADT.
+                
+                The most fundamental operations in the stack ADT include: push(), pop(), peek(), isFull(), isEmpty(). These are all built-in operations to carry out data manipulation and to check the status of the stack.
+                
+                Stack uses pointers that always point to the topmost element within the stack, hence called as the top pointer.
+                
+What is a Queue?
+                A queue is a linear data structure where elements are stored in the FIFO (First In First Out) principle where the first element inserted would be the first element to be accessed. A queue is an Abstract Data Type (ADT) similar to stack, the thing that makes queue different from stack is that a queue is open at both its ends. The data is inserted into the queue through one end and deleted from it using the other end. Queue is very frequently used in most programming languages.
+
+                car
+                A real-world example of queue can be a single-lane one-way road, where the vehicle enters first, exits first. More real-world examples can be seen as queues at the ticket windows and bus-stops.
+
+                Ezoic
+                Representation of Queues
+                Similar to the stack ADT, a queue ADT can also be implemented using arrays, linked lists, or pointers. As a small example in this tutorial, we implement queues using a one-dimensional array.
+
+                Representation of queues
+                Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+
+                Basic Operations in Queue
+                Queue operations also include initialization of a queue, usage and permanently deleting the data from the memory.
+
+                The most fundamental operations in the queue ADT include: enqueue(), dequeue(), peek(), isFull(), isEmpty(). These are all built-in operations to carry out data manipulation and to check the status of the queue.
+
+                Queue uses two pointers − front and rear. The front pointer accesses the data from the front end (helping in enqueueing) while the rear pointer accesses data from the rear end (helping in dequeuing).
+
+</pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/introduction-to-tree-data-structure/">5. Trees</a></h3>
+                    <pre>A tree is a non-linear abstract data type with a hierarchy-based structure. It consists of nodes (where the data is stored) that are connected via links. The tree data structure stems from a single node called a root node and has subtrees connected to the root.
+
+                        Tree Data Structure
+                        Ezoic
+                        Important Terms
+                        Following are the important terms with respect to tree.
+                        
+                        Path − Path refers to the sequence of nodes along the edges of a tree.
+                        
+                        Root − The node at the top of the tree is called root. There is only one root per tree and one path from the root node to any node.
+                        
+                        Parent − Any node except the root node has one edge upward to a node called parent.
+                        
+                        Child − The node below a given node connected by its edge downward is called its child node.
+                        
+                        Leaf − The node which does not have any child node is called the leaf node.
+                        
+                        Subtree − Subtree represents the descendants of a node.
+                        
+                        Visiting − Visiting refers to checking the value of a node when control is on the node.
+                        
+                        Traversing − Traversing means passing through nodes in a specific order.
+                        
+                        Levels − Level of a node represents the generation of a node. If the root node is at level 0, then its next child node is at level 1, its grandchild is at level 2, and so on.
+                        
+                        Keys − Key represents a value of a node based on which a search operation is to be carried out for a node.
+                        
+                        Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                        
+                        Types of Trees
+                        There are three types of trees −
+                        
+                        General Trees
+                        
+                        Binary Trees
+                        
+                        Binary Search Trees
+                        
+                        Ezoic
+                        General Trees
+                        General trees are unordered tree data structures where the root node has minimum 0 or maximum ‘n’ subtrees.
+                        
+                        The General trees have no constraint placed on their hierarchy. The root node thus acts like the superset of all the other subtrees.
+                        
+                        General Trees
+                        Binary Trees
+                        Binary Trees are general trees in which the root node can only hold up to maximum 2 subtrees: left subtree and right subtree. Based on the number of children, binary trees are divided into three types.
+                        
+                        Full Binary Tree
+                        
+                        A full binary tree is a binary tree type where every node has either 0 or 2 child nodes.
+                        
+                        Complete Binary Tree
+                        
+                        A complete binary tree is a binary tree type where all the leaf nodes must be on the same level. However, root and internal nodes in a complete binary tree can either have 0, 1 or 2 child nodes.
+                        
+                        Perfect Binary Tree
+                        
+                        A perfect binary tree is a binary tree type where all the leaf nodes are on the same level and every node except leaf nodes have 2 children.
+                        
+                        Binary Trees
+                        Ezoic
+                        Binary Search Trees
+                        Binary Search Trees possess all the properties of Binary Trees including some extra properties of their own, based on some constraints, making them more efficient than binary trees.
+                        
+                        The data in the Binary Search Trees (BST) is always stored in such a way that the values in the left subtree are always less than the values in the root node and the values in the right subtree are always greater than the values in the root node, i.e. left subtree < root node ≤ right subtree.</pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/">6. Graphs</a></h3>
+                    <pre>What is a Graph?
+                        A graph is an abstract data type (ADT) which consists of a set of objects that are connected to each other via links. The interconnected objects are represented by points termed as vertices, and the links that connect the vertices are called edges.
+                        
+                        Formally, a graph is a pair of sets (V, E), where V is the set of vertices and E is the set of edges, connecting the pairs of vertices. Take a look at the following graph −
+                        
+                        Graph Basics
+                        In the above graph,
+                        
+                        V = {a, b, c, d, e}
+                        
+                        E = {ab, ac, bd, cd, de}
+                        
+                        Ezoic
+                        Graph Data Structure
+                        Mathematical graphs can be represented in data structure. We can represent a graph using an array of vertices and a two-dimensional array of edges. Before we proceed further, let's familiarize ourselves with some important terms −
+                        
+                        Vertex − Each node of the graph is represented as a vertex. In the following example, the labeled circle represents vertices. Thus, A to G are vertices. We can represent them using an array as shown in the following image. Here A can be identified by index 0. B can be identified using index 1 and so on.
+                        
+                        Edge − Edge represents a path between two vertices or a line between two vertices. In the following example, the lines from A to B, B to C, and so on represents edges. We can use a two-dimensional array to represent an array as shown in the following image. Here AB can be represented as 1 at row 0, column 1, BC as 1 at row 1, column 2 and so on, keeping other combinations as 0.
+                        
+                        Adjacency − Two node or vertices are adjacent if they are connected to each other through an edge. In the following example, B is adjacent to A, C is adjacent to B, and so on.
+                        
+                        Path − Path represents a sequence of edges between the two vertices. In the following example, ABCD represents a path from A to D.
+                        
+                        graphgraph
+                        Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                        
+                        Operations of Graphs
+                        The primary operations of a graph include creating a graph with vertices and edges, and displaying the said graph. However, one of the most common and popular operation performed using graphs are Traversal, i.e. visiting every vertex of the graph in a specific order.
+                        
+                        There are two types of traversals in Graphs −
+                        
+                        Depth First Search Traversal
+                        
+                        Breadth First Search Traversal
+                        
+                        Depth First Search Traversal
+                        Depth First Search is a traversal algorithm that visits all the vertices of a graph in the decreasing order of its depth. In this algorithm, an arbitrary node is chosen as the starting point and the graph is traversed back and forth by marking unvisited adjacent nodes until all the vertices are marked.
+                        
+                        The DFS traversal uses the stack data structure to keep track of the unvisited nodes.
+                        
+                        Click and check Depth First Search Traversal
+                        
+                        Breadth First Search Traversal
+                        Breadth First Search is a traversal algorithm that visits all the vertices of a graph present at one level of the depth before moving to the next level of depth. In this algorithm, an arbitrary node is chosen as the starting point and the graph is traversed by visiting the adjacent vertices on the same depth level and marking them until there is no vertex left.
+                        
+                        The DFS traversal uses the queue data structure to keep track of the unvisited nodes.
+                        
+                        Click and check Breadth First Search Traversal
+                        
+                        Ezoic
+                        Representation of Graphs
+                        While representing graphs, we must carefully depict the elements (vertices and edges) present in the graph and the relationship between them. Pictorially, a graph is represented with a finite set of nodes and connecting links between them. However, we can also represent the graph in other most commonly used ways, like −
+                        
+                        Adjacency Matrix
+                        
+                        Adjacency List
+                        
+                        Adjacency Matrix
+                        The Adjacency Matrix is a V x V matrix where the values are filled with either 0 or 1. If the link exists between Vi and Vj, it is recorded 1; otherwise, 0.
+                        
+                        For the given graph below, let us construct an adjacency matrix −
+                        
+                        Adjacency_Matrix
+                        The adjacency matrix is −
+                        
+                        adjacency_matrix
+                        Adjacency List
+                        The adjacency list is a list of the vertices directly connected to the other vertices in the graph.
+                        
+                        Adjacency_Matrix
+                        The adjacency list is −
+                        
+                        adjacency list
+                        Types of graph
+                        There are two basic types of graph −
+                        
+                        Directed Graph
+                        
+                        Undirected Graph
+                        
+                        Directed graph, as the name suggests, consists of edges that possess a direction that goes either away from a vertex or towards the vertex. Undirected graphs have edges that are not directed at all.
+                        
+                        Directed Graph
+                        Directed Graph
+                        
+                        Undirected_Grap
+                        Undirected Graph
+                        
+                        Ezoic
+                        Spanning Tree
+                        A spanning tree is a subset of an undirected graph that contains all the vertices of the graph connected with the minimum number of edges in the graph. Precisely, the edges of the spanning tree is a subset of the edges in the original graph.
+                        
+                        If all the vertices are connected in a graph, then there exists at least one spanning tree. In a graph, there may exist more than one spanning tree.
+                        
+                        Properties
+                        A spanning tree does not have any cycle.
+                        
+                        Any vertex can be reached from any other vertex.
+                        
+                        Example
+                        In the following graph, the highlighted edges form a spanning tree.
+                        
+                        Spanning Tree
+                        Minimum Spanning Tree
+                        A Minimum Spanning Tree (MST) is a subset of edges of a connected weighted undirected graph that connects all the vertices together with the minimum possible total edge weight. To derive an MST, Prim's algorithm or Kruskal's algorithm can be used. Hence, we will discuss Prim's algorithm in this chapter.
+                        
+                        As we have discussed, one graph may have more than one spanning tree. If there are n number of vertices, the spanning tree should have n − l1 number of edges. In this context, if each edge of the graph is associated with a weight and there exists more than one spanning tree, we need to find the minimum spanning tree of the graph.
+                        
+                        Moreover, if there exist any duplicate weighted edges, the graph may have multiple minimum spanning tree.
+                        
+                        Minimum Spanning Tree
+                        In the above graph, we have shown a spanning tree though it's not the minimum spanning tree. The cost of this spanning tree is (5+7+3+3+5+8+3+4)=38.
+                        
+                        Shortest Path
+                        The shortest path in a graph is defined as the minimum cost route from one vertex to another. This is most commonly seen in weighted directed graphs but are also applicable to undirected graphs.
+                        
+                        A popular real−world application of finding the shortest path in a graph is a map. Navigation is made easier and simpler with the various shortest path algorithms where destinations are considered vertices of the graph and routes are the edges. The two common shortest path algorithms are −
+                        
+                        Dijkstra's Shortest Path Algorithm
+                        
+                        Bellman Ford's Shortest Path Algorithm</pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/sorting-algorithms/">7. Sorting and Searching</a></h3>
+                <pre>Sorting refers to arranging data in a particular format. Sorting algorithm specifies the way to arrange data in a particular order. Most common orders are in numerical or lexicographical order.
+
+                    The importance of sorting lies in the fact that data searching can be optimized to a very high level, if data is stored in a sorted manner. Sorting is also used to represent data in more readable formats. Following are some of the examples of sorting in real-life scenarios −
+                    
+                    Telephone Directory − The telephone directory stores the telephone numbers of people sorted by their names, so that the names can be searched easily.
+                    
+                    Dictionary − The dictionary stores words in an alphabetical order so that searching of any word becomes easy.
+                    
+                    In-place Sorting and Not-in-place Sorting
+                    Sorting algorithms may require some extra space for comparison and temporary storage of few data elements. These algorithms do not require any extra space and sorting is said to happen in-place, or for example, within the array itself. This is called in-place sorting. Bubble sort is an example of in-place sorting.
+                    
+                    However, in some sorting algorithms, the program requires space which is more than or equal to the elements being sorted. Sorting which uses equal or more space is called not-in-place sorting. Merge-sort is an example of not-in-place sorting.
+                    
+                    Ezoic
+                    Stable and Not Stable Sorting
+                    If a sorting algorithm, after sorting the contents, does not change the sequence of similar content in which they appear, it is called stable sorting.
+                    
+                    Stable Sorting
+                    If a sorting algorithm, after sorting the contents, changes the sequence of similar content in which they appear, it is called unstable sorting.
+                    
+                    Unstable Sorting
+                    Stability of an algorithm matters when we wish to maintain the sequence of original elements, like in a tuple for example.
+                    
+                    Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                    
+                    Adaptive and Non-Adaptive Sorting Algorithm
+                    A sorting algorithm is said to be adaptive, if it takes advantage of already 'sorted' elements in the list that is to be sorted. That is, while sorting if the source list has some element already sorted, adaptive algorithms will take this into account and will try not to re-order them.
+                    
+                    A non-adaptive algorithm is one which does not take into account the elements which are already sorted. They try to force every single element to be re-ordered to confirm their sorted ness.
+                    
+                    Ezoic
+                    Important Terms
+                    Some terms are generally coined while discussing sorting techniques, here is a brief introduction to them −
+                    
+                    Increasing Order
+                    A sequence of values is said to be in increasing order, if the successive element is greater than the previous one. For example, 1, 3, 4, 6, 8, 9 are in increasing order, as every next element is greater than the previous element.
+                    
+                    Decreasing Order
+                    A sequence of values is said to be in decreasing order, if the successive element is less than the current one. For example, 9, 8, 6, 4, 3, 1 are in decreasing order, as every next element is less than the previous element.
+                    
+                    Non-Increasing Order
+                    A sequence of values is said to be in non-increasing order, if the successive element is less than or equal to its previous element in the sequence. This order occurs when the sequence contains duplicate values. For example, 9, 8, 6, 3, 3, 1 are in non-increasing order, as every next element is less than or equal to (in case of 3) but not greater than any previous element.
+                    
+                    Non-Decreasing Order
+                    A sequence of values is said to be in non-decreasing order, if the successive element is greater than or equal to its previous element in the sequence. This order occurs when the sequence contains duplicate values. For example, 1, 3, 3, 6, 8, 9 are in non-decreasing order, as every next element is greater than or equal to (in case of 3) but not less than the previous one.
+                    
+                    There are several sorting techniques available to sort the contents of various data structures. Following are some of those −
+                    
+                    Bubble Sort
+                    
+                    Insertion Sort
+                    
+                    Selection Sort
+                    
+                    Merge Sort
+                    
+                    Shell Sort
+                    
+                    Heap Sort
+                    
+                    Bucket Sort Algorithm
+                    
+                    Counting Sort Algorithm
+                    
+                    Radix Sort Algorithm
+                    
+                    Quick Sort
+                    In the previous section, we have discussed various Sorting Techniques and cases in which they can be used. However, the main idea behind performing sorting is to arrange the data in an orderly way, making it easier to search for any element within the sorted data.
+
+                    
+                    
+                    <pre class ="text">Searching Algorithms in Data Structures</pre>
+                    Searching is a process of finding a particular record, which can be a single element or a small chunk, within a huge amount of data. The data can be in various forms: arrays, linked lists, trees, heaps, and graphs etc. With the increasing amount of data nowadays, there are multiple techniques to perform the searching operation.
+                    Various searching techniques can be applied on the data structures to retrieve certain data. A search operation is said to be successful only if it returns the desired element or data; otherwise, the searching method is unsuccessful.
+                    
+                    There are two categories these searching techniques fall into. They are −
+                    
+                    Sequential Searching
+                    
+                    Interval Searching
+                    
+                    Sequential Searching
+                    As the name suggests, the sequential searching operation traverses through each element of the data sequentially to look for the desired data. The data need not be in a sorted manner for this type of search.
+                    
+                    Example − Linear Search
+                    
+                    Linear_Search
+                    Fig. 1: Linear Search Operation
+                    
+                    Interval Searching
+                    Unlike sequential searching, the interval searching operation requires the data to be in a sorted manner. This method usually searches the data in intervals; it could be done by either dividing the data into multiple sub-parts or jumping through the indices to search for an element.
+                    
+                    Example − Binary Search, Jump Search etc.
+                    
+                    Binary_Search_Operation
+                    Fig. 2: Binary Search Operation
+                    
+                    Ezoic
+                    Evaluating Searching Algorithms
+                    Usually, not all searching techniques are suitable for all types of data structures. In some cases, a sequential search is preferable while in other cases interval searching is preferable. Evaluation of these searching techniques is done by checking the running time taken by each searching method on a particular input.
+                    
+                    This is where asymptotic notations come into the picture. To learn more about Asymptotic Notations, please click here.
+                    
+                    To explain briefly, there are three different cases of time complexity in which a program can run. They are −
+                    
+                    Best Case
+                    
+                    Average Case
+                    
+                    Worst Case
+                    
+                    We mostly concentrate on the only best-case and worst-case time complexities, as the average case is difficult to compute. And since the running time is based on the amount of input given to the program, the worst-case time complexity best describes the performance of any algorithm.
+                    
+                    For instance, the best case time complexity of a linear search is O(1) where the desired element is found in the first iteration; whereas the worst case time complexity is O(n) when the program traverses through all the elements and still does not find an element. This is labelled as an unsuccessful search. Therefore, the actual time complexity of a linear search is seen as O(n), where n is the number of elements present in the input data structure.
+                    
+                    Many types of searching methods are used to search for data entries in various data structures. Some of them include −
+                    
+                    Linear Search
+                    
+                    Binary Search
+                    
+                    Interpolation Search
+                    
+                    Jump Search
+                    
+                    Hash Table
+                    
+                    Exponential Search
+                    
+                    Sublist search
+                    
+                    Fibonacci Search
+                    
+                    Ubiquitous Binary Search</pre>
+                </li>
+                <li class="roadmap-item">
+                    <h3><a href="https://www.geeksforgeeks.org/dynamic-programming/">8. Dynamic Programming</a></h3>
+                    <pre>Dynamic programming approach is similar to divide and conquer in breaking down the problem into smaller and yet smaller possible sub-problems. But unlike divide and conquer, these sub-problems are not solved independently. Rather, results of these smaller sub-problems are remembered and used for similar or overlapping sub-problems.
+
+                        Mostly, dynamic programming algorithms are used for solving optimization problems. Before solving the in-hand sub-problem, dynamic algorithm will try to examine the results of the previously solved sub-problems. The solutions of sub-problems are combined in order to achieve the best optimal final solution. This paradigm is thus said to be using Bottom-up approach.
+                        
+                        So we can conclude that −
+                        
+                        The problem should be able to be divided into smaller overlapping sub-problem.
+                        
+                        Final optimum solution can be achieved by using an optimum solution of smaller sub-problems.
+                        
+                        Dynamic algorithms use memorization.
+                        
+                        Dynamic_Programming_Approach
+                        However, in a problem, two main properties can suggest that the given problem can be solved using Dynamic Programming. They are −
+                        
+                        Overlapping Sub-Problems
+                        Similar to Divide-and-Conquer approach, Dynamic Programming also combines solutions to sub-problems. It is mainly used where the solution of one sub-problem is needed repeatedly. The computed solutions are stored in a table, so that these don’t have to be re-computed. Hence, this technique is needed where overlapping sub-problem exists.
+                        
+                        For example, Binary Search does not have overlapping sub-problem. Whereas recursive program of Fibonacci numbers have many overlapping sub-problems.
+                        
+                        Optimal Sub-Structure
+                        A given problem has Optimal Substructure Property, if the optimal solution of the given problem can be obtained using optimal solutions of its sub-problems.
+                        
+                        For example, the Shortest Path problem has the following optimal substructure property −
+                        
+                        If a node x lies in the shortest path from a source node u to destination node v, then the shortest path from u to v is the combination of the shortest path from u to x, and the shortest path from x to v.
+                        
+                        The standard All Pair Shortest Path algorithms like Floyd-Warshall and Bellman-Ford are typical examples of Dynamic Programming.
+                        
+                        Steps of Dynamic Programming Approach
+                        Dynamic Programming algorithm is designed using the following four steps −
+                        
+                        Characterize the structure of an optimal solution.
+                        
+                        Recursively define the value of an optimal solution.
+                        
+                        Compute the value of an optimal solution, typically in a bottom-up fashion.
+                        
+                        Construct an optimal solution from the computed information.
+                        
+                        Ezoic
+                        Dynamic Programming vs. Greedy vs. Divide and Conquer
+                        In contrast to greedy algorithms, where local optimization is addressed, dynamic algorithms are motivated for an overall optimization of the problem.
+                        
+                        In contrast to divide and conquer algorithms, where solutions are combined to achieve an overall solution, dynamic algorithms use the output of a smaller sub-problem and then try to optimize a bigger sub-problem. Dynamic algorithms use memorization to remember the output of already solved sub-problems.
+                        
+                        Explore our latest online courses and learn new skills at your own pace. Enroll and become a certified expert to boost your career.
+                        
+                        Examples of Dynamic Programming
+                        The following computer problems can be solved using dynamic programming approach −
+                        
+                        Matrix Chain Multiplication
+                        
+                        Floyd Warshall Algorithm
+                        
+                        0-1 Knapsack Problem
+                        
+                        Longest Common Subsequence Algorithm
+                        
+                        Travelling Salesman Problem (Dynamic Approach)
+                        
+                        Dynamic programming can be used in both top-down and bottom-up manner. And of course, most of the times, referring to the previous solution output is cheaper than re-computing in terms of CPU cycles.</pre>
+                </li>
+             
+            </ul>
+            </div>
+        </span>
+    </section>
+
+
+</body>
+</html>
